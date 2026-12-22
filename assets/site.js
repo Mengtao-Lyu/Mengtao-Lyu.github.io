@@ -3,7 +3,7 @@
 // ---- theme: restore before paint (this file is loaded in <head> without defer) ----
 (function () {
   const saved = localStorage.getItem('moat-theme');
-  if (saved === 'dark') {   // light (off-white) is the default; dark only when chosen
+  if (saved !== 'light') {   // dark is the default; light only when the visitor chose it
     document.documentElement.setAttribute('data-theme', 'dark');
   }
 })();

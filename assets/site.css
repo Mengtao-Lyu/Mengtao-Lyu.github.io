@@ -143,7 +143,7 @@ h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);font-weight:700;letter-spa
 .thrust .more{font-size:14px;font-weight:600;color:var(--ink)}
 
 /* 2x2 matrix */
-.matrix{display:grid;grid-template-columns:130px 1fr 1fr;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;font-size:14.5px;background:var(--surface)}
+.matrix{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1fr);border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;font-size:14.5px;background:var(--surface)}
 .matrix div{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:62px}
 .matrix div:nth-child(3n){border-right:none}
 .matrix div:nth-last-child(-n+3){border-bottom:none}
@@ -248,4 +248,11 @@ h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);font-weight:700;letter-spa
   .member{grid-template-columns:72px 1fr}
   .member .ph-img{width:72px;height:72px}
   .course{grid-template-columns:1fr;gap:2px}
+  .why{padding:20px 16px}
+  .matrix{grid-template-columns:84px minmax(0,1fr) minmax(0,1fr);font-size:13px;line-height:1.45}
+  .matrix div{padding:10px;min-height:0;overflow-wrap:break-word}
+  .matrix .h{font-size:13px}
+  .matrix .moat{font-size:17px}
+  .matrix .moat small{font-size:11.5px}
+  .matrix .moat::after{top:10px;right:10px;width:8px;height:8px}
 }
