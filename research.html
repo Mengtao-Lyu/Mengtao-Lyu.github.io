@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · MOAT Lab</title>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html" aria-label="MOAT Lab home"><img src="assets/img/MOAT_logo.svg" alt="MOAT — Multi Operator Agent Team"></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" class="on">Research</a></li>
+        <li><a href="pi.html">PI</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <!-- HIDDEN for now: <li><a href="teaching.html">Teaching</a></li> -->
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode"></button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-head">
+      <span class="kicker">MOAT Lab · Research</span>
+      <h1 class="page-title">Research<span class="dot">.</span></h1>
+      <p class="page-lead">Three connected thrusts (sensing, trustworthy agents and teaming at scale), studied in aviation, air traffic management, driving and uncrewed aircraft.</p>
+    </header>
+
+    <div class="chips" style="margin-bottom:34px">
+      <button class="chip on" data-filter="all">All</button>
+      <button class="chip" data-filter="sensing">Sensing the Human</button>
+      <button class="chip" data-filter="agents">Trustworthy Agents</button>
+      <button class="chip" data-filter="scale">Teaming at Scale</button>
+      <button class="chip" data-filter="aviation">Aviation &amp; ATM</button>
+      <button class="chip" data-filter="driving">Driving</button>
+      <button class="chip" data-filter="uav">UAV</button>
+    </div>
+
+    <!-- 1 -->
+    <article class="card project" id="sensing" data-tags="sensing scale">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <g><circle cx="60" cy="38" r="10"/><path d="M42 72a18 16 0 0 1 36 0"/></g>
+          <g><circle cx="110" cy="34" r="10"/><path d="M92 68a18 16 0 0 1 36 0"/></g>
+          <g><circle cx="160" cy="38" r="10"/><path d="M142 72a18 16 0 0 1 36 0"/></g>
+          <path d="M20 112h28l8-18 10 34 10-26 8 10h22l7-14 9 26 8-12h24l8-20 10 30 8-10h20" stroke="var(--cherry)"/>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Measuring and Predicting Team States</h3>
+        <p>Multimodal physiological and behavioural data (eye tracking, ECG, EDA, respiration and interaction logs) fused with machine learning to measure and predict how multi-member teams perform, going beyond dyads.</p>
+        <div class="tags"><span class="tag t">Sensing the Human</span><span class="tag t">Teaming at Scale</span></div>
+        <div class="papers">
+          <a class="paper" href="https://doi.org/10.1177/10711813261499640"><small>DOI</small>Lyu et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1177/10711813261485900"><small>DOI</small>Rojas, Lyu et al., 2026</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="card project" id="agents" data-tags="sensing agents aviation">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="20" y="30" width="110" height="80" rx="6"/>
+          <path d="M20 70h110M75 30v80"/>
+          <circle cx="47" cy="50" r="9"/><circle cx="103" cy="90" r="9"/>
+          <path d="M47 50L103 90" stroke="var(--cherry)" stroke-dasharray="4 5"/>
+          <circle cx="103" cy="90" r="3.5" fill="var(--cherry)" stroke="none"/>
+          <path d="M148 46h52a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8h-30l-12 12v-12h-10a8 8 0 0 1-8-8V54a8 8 0 0 1 8-8z"/>
+          <path d="M158 60h34M158 72h22"/>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Gaze-Aware Cognitive Assistance in the Cockpit</h3>
+        <p>Encoding pilots' visual attention as matrices an LLM can reason over, so an assistant can tell when a pilot is troubleshooting and respond in time. Related work models attention resources and detects spatial disorientation for attention-guided intervention.</p>
+        <div class="tags"><span class="tag t">Sensing the Human</span><span class="tag t">Trustworthy Agents</span><span class="tag">Aviation</span></div>
+        <div class="papers">
+          <a class="paper" href="https://doi.org/10.1016/j.ijhcs.2025.103617"><small>DOI</small>Lyu &amp; Li, 2025</a>
+          <a class="paper" href="https://doi.org/10.1016/j.ress.2026.113584"><small>DOI</small>Yuan et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1016/j.ergon.2024.103630"><small>DOI</small>Lyu et al., 2024</a>
+          <a class="paper" href="https://doi.org/10.1016/j.ssci.2023.106295"><small>DOI</small>Lyu et al., 2023 (review)</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="card project" id="scale" data-tags="scale sensing aviation">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="110" cy="75" r="56"/><circle cx="110" cy="75" r="34" stroke-dasharray="3 5"/>
+          <path d="M110 19v112M54 75h112"/>
+          <path d="M110 75L150 36" stroke="var(--cherry)"/>
+          <path d="M70 52l6-4 2 7z" fill="currentColor"/><path d="M140 100l7 1-3 6z" fill="currentColor"/><path d="M135 50l5 5-7 1z" fill="var(--cherry)" stroke="var(--cherry)"/>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Shared Situation Awareness in Air Traffic Control Teams</h3>
+        <p>Team-level eye tracking shows how multi-sector planning shapes shared situation awareness among controllers. Related work uses fixation-state transitions and LLM-tuned thresholds to predict missed detections, and forecasts workload for human–AI decision support.</p>
+        <div class="tags"><span class="tag t">Teaming at Scale</span><span class="tag t">Sensing the Human</span><span class="tag">ATM</span></div>
+        <div class="papers">
+          <a class="paper" href="https://doi.org/10.1007/978-3-032-29459-3_12"><small>DOI</small>Li et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1007/978-3-032-29459-3_16"><small>DOI</small>Ramesh et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1016/j.aei.2026.104998"><small>DOI</small>Li, Lyu et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1080/10447318.2024.2448877"><small>DOI</small>Li et al., 2025</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="card project" data-tags="agents aviation">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M20 110h180"/>
+          <rect x="30" y="80" width="26" height="30"/><rect x="64" y="66" width="26" height="44"/><rect x="98" y="88" width="26" height="22"/>
+          <rect x="132" y="96" width="26" height="14" stroke="var(--cherry)"/><rect x="166" y="102" width="26" height="8" stroke="var(--cherry)"/>
+          <path d="M170 44v40" stroke="var(--cherry)"/><path d="M170 44h30l-7 7 7 7h-30" stroke="var(--cherry)"/>
+          <text x="22" y="28" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="currentColor" stroke="none">□(gaze → ◇ check)</text>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Explainable Out-of-the-Loop Detection</h3>
+        <p>VALIO turns visual-attention traces into linear temporal logic, so a system can flag when an operator has dropped out of the loop and explain why, in terms people can check.</p>
+        <div class="tags"><span class="tag t">Trustworthy Agents</span><span class="tag">Aviation</span></div>
+        <div class="papers">
+          <a class="paper" href="https://doi.org/10.1016/j.knosys.2024.112086"><small>DOI</small>Lyu et al., 2024</a>
+          <a class="paper" href="https://ebooks.iospress.nl/volumearticle/65163"><small>LINK</small>Lyu et al., 2023</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="card project" data-tags="agents driving">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M28 100v-18l16-26h60l20 26h20a10 10 0 0 1 10 10v8z"/>
+          <circle cx="56" cy="102" r="11"/><circle cx="128" cy="102" r="11"/>
+          <path d="M50 80l8-14h22v14z"/>
+          <rect x="160" y="28" width="38" height="32" rx="6" stroke="var(--cherry)"/>
+          <circle cx="172" cy="43" r="3" fill="var(--cherry)" stroke="none"/><circle cx="186" cy="43" r="3" fill="var(--cherry)" stroke="none"/>
+          <path d="M160 52l-26 22" stroke="var(--cherry)" stroke-dasharray="4 5"/>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Human–AI Co-Driving</h3>
+        <p>How generative AI and in-vehicle agents shape driver cognition: behaviour-aware multimodal reasoning for co-driving, AR head-up displays for blind-spot awareness, and how expectations bias both LLM and human judgement.</p>
+        <div class="tags"><span class="tag t">Trustworthy Agents</span><span class="tag">Driving</span></div>
+        <div class="papers">
+          <span class="paper"><small>CHI ’27</small>Lyu et al., 2027 (accepted)</span>
+          <a class="paper" href="https://doi.org/10.1145/3767308.3835670"><small>DOI</small>Zhang et al., 2026</a>
+          <a class="paper" href="https://doi.org/10.1016/j.ijhcs.2026.103793"><small>DOI</small>Sun et al., 2026 (IJHCS)</a>
+          <a class="paper" href="https://doi.org/10.1145/3772318.3790492"><small>DOI</small>Sun et al., 2026 (CHI)</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="card project" data-tags="agents uav">
+      <figure class="fig-well">
+        <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M70 70h80M110 62v16"/><rect x="96" y="62" width="28" height="16" rx="4"/>
+          <path d="M52 62h36M132 62h36"/><path d="M70 62v8M150 62v8"/>
+          <path d="M110 92l26 9v18c0 14-11 22-26 26-15-4-26-12-26-26v-18z" stroke="var(--cherry)"/>
+          <path d="M99 117l8 8 15-16" stroke="var(--cherry)"/>
+        </svg>
+        <figcaption>Replace with graphical abstract</figcaption>
+      </figure>
+      <div class="body">
+        <h3>Safe Learning for Uncrewed Aircraft</h3>
+        <p>TRUST-UP pairs reinforcement learning with control-barrier-function safety filters, so learned UAV pursuit behaviour stays inside constraints that humans can verify.</p>
+        <div class="tags"><span class="tag t">Trustworthy Agents</span><span class="tag">UAV</span></div>
+        <div class="papers">
+          <a class="paper" href="https://doi.org/10.1016/j.aei.2026.104963"><small>DOI</small>Deng, Lyu et al., 2026</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-invert" src="assets/img/MOAT_logo.svg" alt="MOAT">
+    <span>© 2027 MOAT Lab · City University of Hong Kong (Dongguan)</span>
+    <nav><a href="join.html">Join us</a><a href="https://scholar.google.com/citations?user=PTUSRFcAAAAJ">Scholar</a></nav>
+  </div>
+</footer>
+</body>
+</html>
