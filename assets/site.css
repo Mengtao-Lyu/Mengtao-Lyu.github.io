@@ -213,6 +213,9 @@ h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);font-weight:700;letter-spa
 .prose ul{margin:10px 0 10px 22px}
 .prose li{margin:6px 0}
 .prose li::marker{color:var(--cherry)}
+.want-you{margin:44px 0 0}
+.want-you img{width:100%;height:auto;border-radius:var(--radius)}
+.want-you figcaption{margin-top:18px;text-align:center;font-family:var(--serif);font-weight:900;font-size:clamp(30px,6vw,48px);letter-spacing:.04em;color:var(--ink);line-height:1.1}
 .callout{background:var(--cherry-tint);border-left:3px solid var(--cherry);border-radius:6px;padding:16px 20px;margin:16px 0}
 .callout b{color:var(--ink);display:block;margin-bottom:2px}
 .callout p{margin:0;font-size:15px}
